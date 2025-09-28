@@ -81,7 +81,6 @@ img {
 }
 
 /* ===== HEADER ===== */
-/* Basic Header */
 header {
   width: 100%;
   padding: 1rem 2rem;
@@ -142,7 +141,6 @@ header.scrolled .bar {
 header.scrolled #nav-left img {
   filter: brightness(0) saturate(100%); /* Make logo black on scroll */
 }
-
 
 #nav-left {
   display: flex;
@@ -255,7 +253,7 @@ header.scrolled #nav-left img {
   justify-content: center;
   align-items: center;
   padding: 2rem;
-   transform: scale(0.95);
+  transform: scale(0.95);
   opacity: 0;
   transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1), opacity 1s ease;
   margin-top: 3rem;
